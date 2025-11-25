@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurum Atelier · Sign Up</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              royalGold: "#cfa02d",
+              mutedGold: "#b8912c",
+              softCream: "#f8f4ef",
+              deepSlate: "#0f0f0f",
+            },
+            fontFamily: {
+              display: ["'Playfair Display'", "serif"],
+              body: ["'Inter'", "system-ui", "sans-serif"],
+            },
+            boxShadow: {
+              glow: "0 10px 40px rgba(207,160,45,0.25)",
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="min-h-screen bg-deepSlate text-softCream font-body">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(207,160,45,0.25),_transparent_60%)]"></div>
+    <div class="relative z-10 flex min-h-screen">
+      <div class="hidden lg:flex w-1/2 p-10">
+        <div class="w-full rounded-[32px] border border-white/10 bg-white/5 backdrop-blur-xl p-10 flex flex-col justify-between">
+          <div>
+            <p class="text-sm uppercase tracking-[0.4em] text-royalGold mb-4">Aurum Atelier</p>
+            <h1 class="text-4xl font-display leading-tight">
+              Membership for the modern collector
+            </h1>
+            <p class="text-white/70 mt-4">
+              Receive atelier appointments, limited edition previews, and concierge support in every city.
+            </p>
+          </div>
+          <div class="space-y-6">
+            <div>
+              <p class="text-3xl font-semibold text-royalGold">72h</p>
+              <p class="text-white/70 text-sm">Global delivery promise</p>
+            </div>
+            <div>
+              <p class="text-3xl font-semibold text-softCream">250+</p>
+              <p class="text-white/70 text-sm">Members-only silhouettes</p>
+            </div>
+            <div class="flex gap-4">
+              <div class="h-20 w-20 rounded-2xl bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=400&q=80');"></div>
+              <div class="h-20 w-20 rounded-2xl bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=400&q=80');"></div>
+              <div class="h-20 w-20 rounded-2xl bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=400&q=80');"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <main class="flex-1 flex items-center justify-center p-6">
+        <div class="w-full max-w-md space-y-8">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full border border-royalGold flex items-center justify-center text-2xl font-bold text-royalGold">
+                A
+              </div>
+              <div>
+                <p class="text-lg tracking-wide font-semibold uppercase text-royalGold">Aurum Atelier</p>
+                <p class="text-xs text-softCream/70 tracking-[0.3em] uppercase">crafted luxury</p>
+              </div>
+            </div>
+            <a
+              href="index.html"
+              class="text-xs uppercase tracking-[0.4em] border border-white/20 rounded-full px-4 py-2 hover:border-royalGold hover:text-royalGold duration-200"
+            >
+              Back
+            </a>
+          </div>
+          <div class="rounded-[32px] border border-white/10 bg-white/5 backdrop-blur-2xl p-8 shadow-glow">
+            <div class="space-y-3">
+              <p class="text-xs uppercase tracking-[0.4em] text-white/60">Join the maison</p>
+              <h2 class="text-3xl font-display">Create your profile</h2>
+              <p class="text-white/70 text-sm">
+                Schedule atelier visits, personalize sizing, and unlock new capsule releases.
+              </p>
+            </div>
+            <form id="signupForm" class="mt-8 space-y-5">
+              <div>
+                <label class="text-xs uppercase tracking-[0.4em] text-white/50">Full name</label>
+                <input
+                  required
+                  type="text"
+                  name="name"
+                  class="mt-2 w-full px-4 py-3 rounded-2xl bg-white/10 border border-white/20 focus:border-royalGold focus:outline-none"
+                  placeholder="Elena Garcia"
+                />
+              </div>
+              <div>
+                <label class="text-xs uppercase tracking-[0.4em] text-white/50">Email</label>
+                <input
+                  required
+                  type="email"
+                  name="email"
+                  class="mt-2 w-full px-4 py-3 rounded-2xl bg-white/10 border border-white/20 focus:border-royalGold focus:outline-none"
+                  placeholder="name@atelier.com"
+                />
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="text-xs uppercase tracking-[0.4em] text-white/50">Password</label>
+                  <input
+                    required
+                    type="password"
+                    name="password"
+                    class="mt-2 w-full px-4 py-3 rounded-2xl bg-white/10 border border-white/20 focus:border-royalGold focus:outline-none"
+                    placeholder="••••••••"
+                  />
+                </div>
+                <div>
+                  <label class="text-xs uppercase tracking-[0.4em] text-white/50">City</label>
+                  <input
+                    type="text"
+                    name="city"
+                    class="mt-2 w-full px-4 py-3 rounded-2xl bg-white/10 border border-white/20 focus:border-royalGold focus:outline-none"
+                    placeholder="Dubai"
+                  />
+                </div>
+              </div>
+              <div>
+                <label class="text-xs uppercase tracking-[0.4em] text-white/50">Interest</label>
+                <select
+                  name="interest"
+                  class="mt-2 w-full px-4 py-3 rounded-2xl bg-white/10 border border-white/20 focus:border-royalGold focus:outline-none"
+                >
+                  <option class="bg-deepSlate">Fine jewelry</option>
+                  <option class="bg-deepSlate">Timepieces</option>
+                  <option class="bg-deepSlate">Leather goods</option>
+                </select>
+              </div>
+              <div class="flex items-center gap-3 text-sm text-white/70">
+                <input type="checkbox" id="terms" required class="accent-royalGold" />
+                <label for="terms">I agree to the maison membership guidelines.</label>
+              </div>
+              <button
+                type="submit"
+                class="w-full py-3 rounded-2xl bg-royalGold text-deepSlate uppercase tracking-wide hover:bg-white duration-200"
+              >
+                Create account
+              </button>
+            </form>
+            <p id="formMessage" class="mt-4 text-center text-sm text-royalGold hidden">
+              Merci. Your application has been received.
+            </p>
+          </div>
+          <p class="text-center text-xs text-white/50">
+            Questions? Email
+            <a class="underline hover:text-royalGold" href="mailto:concierge@aurumatelier.com">concierge@aurumatelier.com</a>
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script>
+      document.getElementById("signupForm").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const message = document.getElementById("formMessage");
+        message.classList.remove("hidden");
+        message.classList.add("block");
+        event.target.reset();
+      });
+    </script>
+  </body>
+</html>
+
+
