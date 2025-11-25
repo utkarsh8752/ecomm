@@ -1,0 +1,410 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurum Atelier · Luxury E‑Commerce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              royalGold: "#cfa02d",
+              mutedGold: "#b8912c",
+              softCream: "#f8f4ef",
+              deepSlate: "#0f0f0f",
+            },
+            fontFamily: {
+              display: ["'Playfair Display'", "serif"],
+              body: ["'Inter'", "system-ui", "sans-serif"],
+            },
+            boxShadow: {
+              glow: "0 10px 40px rgba(207,160,45,0.2)",
+            },
+            backgroundImage: {
+              "gold-gradient":
+                "linear-gradient(135deg, rgba(255,255,255,0.15), rgba(207,160,45,0.25))",
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-deepSlate text-softCream font-body">
+    <div class="relative min-h-screen overflow-hidden">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(207,160,45,0.3),_transparent_55%)]"></div>
+      <div class="relative z-10 max-w-6xl mx-auto px-6">
+        <header class="flex flex-wrap items-center justify-between py-6 gap-4">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-full border border-royalGold flex items-center justify-center text-2xl font-bold text-royalGold">
+              A
+            </div>
+            <div>
+              <p class="text-lg tracking-wide font-semibold uppercase text-royalGold">Aurum Atelier</p>
+              <p class="text-xs text-softCream/70 tracking-[0.3em] uppercase">crafted luxury</p>
+            </div>
+          </div>
+
+          <button
+            id="navToggle"
+            class="md:hidden border border-white/20 px-4 py-2 rounded-full text-sm tracking-wide uppercase"
+          >
+            Menu
+          </button>
+
+          <nav
+            id="mainNav"
+            class="w-full md:w-auto md:flex items-center gap-8 text-sm uppercase tracking-widest text-white/70 hidden md:flex"
+          >
+            <a class="hover:text-royalGold duration-200" href="#">New In</a>
+            <a class="hover:text-royalGold duration-200" href="#">Collections</a>
+            <a class="hover:text-royalGold duration-200" href="#">Bespoke</a>
+            <a class="hover:text-royalGold duration-200" href="#">Stories</a>
+            <button
+              data-signup-trigger="nav"
+              class="md:hidden mt-4 border border-royalGold px-4 py-2 rounded-full uppercase tracking-wide hover:bg-royalGold hover:text-deepSlate duration-200"
+            >
+              Sign up
+            </button>
+          </nav>
+
+          <div class="hidden md:flex items-center gap-4">
+            <button class="text-sm tracking-wide uppercase hover:text-royalGold duration-200">Sign in</button>
+            <button class="px-5 py-2 rounded-full border border-royalGold text-sm uppercase tracking-wide hover:bg-royalGold hover:text-deepSlate duration-200">
+              Shop now
+            </button>
+            <button data-signup-trigger="nav" class="px-5 py-2 rounded-full bg-white/10 text-sm uppercase tracking-wide hover:bg-royalGold hover:text-deepSlate duration-200">
+              Sign up
+            </button>
+          </div>
+        </header>
+
+        <section class="grid md:grid-cols-2 gap-12 py-10 items-center">
+          <div class="space-y-6 animate-in">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs uppercase tracking-[0.4em]">
+              New Season
+              <span class="w-1.5 h-1.5 rounded-full bg-royalGold"></span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-display leading-tight text-white">
+              Timeless elegance crafted in
+              <span class="text-royalGold">golden harmony</span>
+            </h1>
+            <p class="text-white/70 max-w-xl">
+              Discover heirloom pieces designed for modern connoisseurs. Every
+              silhouette is sculpted with precision, wrapped in a palette of
+              luminous gold and whisper-soft whites.
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <button data-signup-trigger="hero" class="px-6 py-3 bg-royalGold text-deepSlate rounded-full uppercase tracking-wide shadow-glow hover:bg-white duration-200">
+                Explore collection
+              </button>
+              <button class="px-6 py-3 border border-white/30 rounded-full uppercase tracking-wide hover:border-royalGold hover:text-royalGold duration-200">
+                View lookbook
+              </button>
+            </div>
+            <div class="flex gap-8 pt-4 text-white/70 text-sm">
+              <div>
+                <p class="text-3xl text-white font-semibold">18K</p>
+                <p>Certified Gold</p>
+              </div>
+              <div>
+                <p class="text-3xl text-white font-semibold">250+</p>
+                <p>Limited Editions</p>
+              </div>
+              <div>
+                <p class="text-3xl text-white font-semibold">72h</p>
+                <p>Worldwide Shipping</p>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="absolute -inset-6 bg-gold-gradient blur-3xl opacity-50"></div>
+            <div class="relative rounded-[32px] overflow-hidden border border-white/10 bg-white/5 backdrop-blur-xl p-6 space-y-6 animate-in delay-150">
+              <div class="rounded-[24px] h-72 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1522312298940-653d2b79db71?auto=format&fit=crop&w=900&q=80');"></div>
+              <div class="flex items-center justify-between">
+                <div>
+                  <p class="text-lg tracking-wide">Gilded Bloom Ring</p>
+                  <p class="text-royalGold">£890</p>
+                </div>
+                <button class="px-5 py-2 rounded-full bg-white/10 border border-white/20 text-sm uppercase tracking-wide hover:bg-royalGold hover:text-deepSlate duration-200">
+                  Add to bag
+                </button>
+              </div>
+              <div class="flex items-center justify-between text-xs uppercase tracking-[0.4em] text-white/60">
+                <span>Handcrafted</span>
+                <span>Limited release</span>
+                <span>No. 014</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-12 border-y border-white/10">
+          <div class="grid md:grid-cols-3 gap-8">
+            <div class="card-panel">
+              <p class="text-sm tracking-[0.4em] uppercase text-royalGold mb-3">Artisanship</p>
+              <h3 class="text-2xl font-display mb-3">Bespoke ateliers</h3>
+              <p class="text-white/70">
+                Collaborative sessions with master artisans to tailor fit,
+                engraving, and rare stone sourcing.
+              </p>
+            </div>
+            <div class="card-panel">
+              <p class="text-sm tracking-[0.4em] uppercase text-royalGold mb-3">Sourcing</p>
+              <h3 class="text-2xl font-display mb-3">Ethical gold</h3>
+              <p class="text-white/70">
+                Responsibly mined gold and conflict-free diamonds certified at
+                every checkpoint.
+              </p>
+            </div>
+            <div class="card-panel">
+              <p class="text-sm tracking-[0.4em] uppercase text-royalGold mb-3">Experience</p>
+              <h3 class="text-2xl font-display mb-3">White glove</h3>
+              <p class="text-white/70">
+                Personal stylists, signature packaging, and climate-secure global
+                delivery within 72 hours.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-16 space-y-10">
+          <div class="flex flex-wrap items-center justify-between gap-6">
+            <div>
+              <p class="text-xs uppercase tracking-[0.4em] text-white/60">Trending now</p>
+              <h2 class="text-3xl font-display">Curated essentials</h2>
+            </div>
+            <div class="flex gap-3">
+              <button class="slider-prev w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:border-royalGold hover:text-royalGold duration-200">
+                ←
+              </button>
+              <button class="slider-next w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:border-royalGold hover:text-royalGold duration-200">
+                →
+              </button>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="flex gap-6 overflow-hidden" id="productSlider">
+              <article class="product-card">
+                <div class="product-media" style="background-image: url('https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=700&q=80');"></div>
+                <div class="product-info">
+                  <p class="text-lg">Nova Halo Necklace</p>
+                  <p class="text-royalGold">£1,240</p>
+                  <p class="text-white/60 text-sm">18K white gold with Aurora-cut diamonds.</p>
+                </div>
+              </article>
+              <article class="product-card">
+                <div class="product-media" style="background-image: url('https://images.unsplash.com/photo-1523292562811-8fa7962a78c8?auto=format&fit=crop&w=700&q=80');"></div>
+                <div class="product-info">
+                  <p class="text-lg">Lumen Cuff</p>
+                  <p class="text-royalGold">£620</p>
+                  <p class="text-white/60 text-sm">Sculpted cuff with matte gold finish.</p>
+                </div>
+              </article>
+              <article class="product-card">
+                <div class="product-media" style="background-image: url('https://images.unsplash.com/photo-1518544801958-efcbf8a7ec10?auto=format&fit=crop&w=700&q=80');"></div>
+                <div class="product-info">
+                  <p class="text-lg">Eclipse Timepiece</p>
+                  <p class="text-royalGold">£3,900</p>
+                  <p class="text-white/60 text-sm">Swiss movement with pearl dial.</p>
+                </div>
+              </article>
+              <article class="product-card">
+                <div class="product-media" style="background-image: url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=700&q=80');"></div>
+                <div class="product-info">
+                  <p class="text-lg">Celestia Clutch</p>
+                  <p class="text-royalGold">£1,150</p>
+                  <p class="text-white/60 text-sm">Handsewn Italian leather with gilded clasp.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-16 grid md:grid-cols-2 gap-10 items-center">
+          <div class="order-2 md:order-1 space-y-6">
+            <p class="text-xs uppercase tracking-[0.4em] text-white/60">Stories</p>
+            <h2 class="text-3xl font-display">The Maison Journal</h2>
+            <p class="text-white/70">
+              Follow the journey from ateliers in Paris to our minimal flagship in
+              Dubai. Behind each release lies a story blended with heritage,
+              innovation, and soulful craftsmanship.
+            </p>
+            <div class="space-y-4">
+              <div class="flex gap-4 items-start">
+                <span class="text-royalGold tracking-[0.4em] text-xs">Volume 01</span>
+                <div>
+                  <p class="font-semibold">Metal alchemy</p>
+                  <p class="text-white/60 text-sm">Exploring new matte finishes that mimic velvet light.</p>
+                </div>
+              </div>
+              <div class="flex gap-4 items-start">
+                <span class="text-royalGold tracking-[0.4em] text-xs">Volume 02</span>
+                <div>
+                  <p class="font-semibold">Design futures</p>
+                  <p class="text-white/60 text-sm">AI-powered sizing labs delivering bespoke comfort.</p>
+                </div>
+              </div>
+            </div>
+              <button data-signup-trigger="stories" class="px-6 py-3 border border-royalGold rounded-full uppercase tracking-wide hover:bg-royalGold hover:text-deepSlate duration-200">
+              Read journal
+            </button>
+          </div>
+          <div class="order-1 md:order-2 rounded-[32px] overflow-hidden border border-white/10 bg-white/5 backdrop-blur-xl animate-in delay-200">
+            <img
+              class="w-full h-full object-cover"
+              src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=1000&q=80"
+              alt="Boutique interior"
+            />
+          </div>
+        </section>
+
+        <section class="py-16">
+          <div class="grid md:grid-cols-3 gap-8">
+            <div class="p-8 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl space-y-4">
+              <p class="text-5xl text-royalGold">“</p>
+              <p class="text-lg">
+                The craftsmanship is breathtaking. Every unboxing feels ceremonial.
+              </p>
+              <p class="text-white/60 text-sm">Sera L., London</p>
+            </div>
+            <div class="p-8 rounded-3xl border border-royalGold/30 bg-royalGold/10 backdrop-blur-xl space-y-4 scale-105 shadow-glow">
+              <p class="text-5xl text-royalGold">“</p>
+              <p class="text-lg">
+                Seamless bespoke process. The design team captured my story flawlessly.
+              </p>
+              <p class="text-white/80 text-sm">Mikhail P., Dubai</p>
+            </div>
+            <div class="p-8 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl space-y-4">
+              <p class="text-5xl text-royalGold">“</p>
+              <p class="text-lg">
+                Effortless concierge support and exquisite details in every piece.
+              </p>
+              <p class="text-white/60 text-sm">Elena G., Milan</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-16">
+          <div class="rounded-[32px] border border-white/10 bg-white/5 backdrop-blur-xl p-8 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+            <div>
+              <p class="text-xs uppercase tracking-[0.4em] text-white/60">Members club</p>
+              <h3 class="text-2xl font-display">Private appointments & previews</h3>
+              <p class="text-white/70">Enroll for early access to limited editions and immersive salons.</p>
+            </div>
+            <form class="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
+              <input
+                type="email"
+                placeholder="Email address"
+                class="flex-1 px-5 py-3 rounded-full bg-white/10 border border-white/20 placeholder:text-white/40 focus:outline-none focus:border-royalGold"
+              />
+              <button data-signup-trigger="cta" class="px-6 py-3 rounded-full bg-royalGold text-deepSlate uppercase tracking-wide hover:bg-white duration-200">
+                Join waitlist
+              </button>
+            </form>
+          </div>
+        </section>
+
+        <footer class="py-12 border-t border-white/10 flex flex-wrap gap-6 items-center justify-between text-sm text-white/60">
+          <p>© <span id="year"></span> Aurum Atelier. All rights reserved.</p>
+          <div class="flex gap-6 uppercase tracking-[0.4em] text-xs">
+            <a href="#" class="hover:text-royalGold">Instagram</a>
+            <a href="#" class="hover:text-royalGold">Pinterest</a>
+            <a href="#" class="hover:text-royalGold">LinkedIn</a>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <script>
+      const navToggle = document.getElementById("navToggle");
+      const mainNav = document.getElementById("mainNav");
+      navToggle?.addEventListener("click", () => {
+        mainNav.classList.toggle("hidden");
+        mainNav.classList.toggle("flex");
+        mainNav.classList.toggle("flex-col");
+        mainNav.classList.toggle("gap-4");
+        mainNav.classList.add("w-full", "text-center", "md:text-left");
+      });
+
+      const slider = document.getElementById("productSlider");
+      const prev = document.querySelector(".slider-prev");
+      const next = document.querySelector(".slider-next");
+      let scrollPosition = 0;
+
+      const slideWidth = () => slider.children[0].offsetWidth + 24;
+
+      const slideTo = (direction) => {
+        scrollPosition += direction * slideWidth();
+        slider.scrollTo({ left: scrollPosition, behavior: "smooth" });
+      };
+
+      prev?.addEventListener("click", () => slideTo(-1));
+      next?.addEventListener("click", () => slideTo(1));
+
+      const signupTriggers = document.querySelectorAll("[data-signup-trigger]");
+      signupTriggers.forEach((button) =>
+        button.addEventListener("click", () => {
+          window.location.href = "signup.html";
+        })
+      );
+
+      const animatedSections = document.querySelectorAll(".animate-in");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("opacity-100", "translate-y-0");
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+
+      animatedSections.forEach((section) => {
+        section.classList.add("opacity-0", "translate-y-6", "transition-all", "duration-700");
+        observer.observe(section);
+      });
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+    <style>
+      .card-panel {
+        padding: 2rem;
+        border-radius: 1.5rem;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(24px);
+      }
+      .product-card {
+        flex-shrink: 0;
+        width: 16rem;
+        border-radius: 1.75rem;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(24px);
+        overflow: hidden;
+      }
+      .product-media {
+        height: 12rem;
+        background-size: cover;
+        background-position: center;
+      }
+      .product-info {
+        padding: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+      }
+    </style>
+  </body>
+</html>
+
+
